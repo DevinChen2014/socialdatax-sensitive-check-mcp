@@ -1,5 +1,7 @@
 # SocialDataX 敏感词检测 MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-socialdatax-sensitive-check-mcp-9f4ac7ba/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-socialdatax-sensitive-check-mcp-9f4ac7ba)
+
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
 Hosted MCP for checking text for potential platform review risks and querying SocialDataX points balance. A result is a screening aid, not a guarantee of platform acceptance.
